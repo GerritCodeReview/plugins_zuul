@@ -1,12 +1,12 @@
 {
   "checks": {
     "zuul-check:plugins_zuul": {
-      "state": "SCHEDULED",
-      "message": "Change has been enqueued in check",
+      "state": "RUNNING",
+      "message": "Jobs have started running",
       "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/651543,1",
       "started": "2026-10-29T10:22:28Z",
       "created": "2026-10-29T10:22:29Z",
-      "updated": "2026-10-29T10:22:29Z"
+      "updated": "2026-10-29T10:23:07Z"
     }
   }
 }
