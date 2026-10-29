@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86c57163_7cb15012",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-10-29T10:40:55Z",
+      "side": 1,
+      "message": "Holding this one, I need to test the Zuul plugin style against stable-3.13. It has https://gerrit-review.googlesource.com/c/gerrit/+/645345 which allows plugin to use shared style and if that makes it in a 3.13.11 I can craft another commit to remove the copy pasted shared style and require 3.13.11.",
+      "revId": "56a31f930eb69b9a2007e31bb887b61d82bd897e",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
