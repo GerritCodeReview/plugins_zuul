@@ -16,6 +16,23 @@
       "message": "I need to verify it with current stable-3.11.",
       "revId": "366489184b1f7aa306f2e8dc507a50c5f7b9ec00",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72ea26e6_91553069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-10-29T11:10:51Z",
+      "side": 1,
+      "message": "I have tested it locally, looks fine with latest `stable-3.11` of Gerrit 😎",
+      "revId": "366489184b1f7aa306f2e8dc507a50c5f7b9ec00",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ]
 }
